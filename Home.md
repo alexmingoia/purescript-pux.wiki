@@ -7,6 +7,9 @@ Welcome to the purescript-pux wiki!
 - [Pux time-travelling devtool](https://github.com/alexmingoia/pux-devtool)
 - [Pux starter app](https://github.com/alexmingoia/pux-starter-app)
 
+## Components
+- [Tabs](https://github.com/aspidites/purescript-pux-tabs)
+
 ## Apps made with Pux
 
 - ["Rock Paper Scissors" game](https://github.com/spicydonuts/pux-rock-paper-scissors)
