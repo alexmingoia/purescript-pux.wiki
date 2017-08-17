@@ -7,6 +7,7 @@ Welcome to the purescript-pux wiki!
 
 ## Apps made with Pux
 
+- [Pux TodoMVC](https://github.com/alexmingoia/pux-todomvc)
 - ["Rock Paper Scissors" game](https://github.com/spicydonuts/pux-rock-paper-scissors)
 - [Simple PureScript/Pux Dice Simulator](https://github.com/mtesseract/webdice)
 - ["Spot it" game](https://github.com/joelgrus/pux-it)
